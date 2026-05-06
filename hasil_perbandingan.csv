@@ -1,0 +1,5 @@
+Model,Dataset,Accuracy,Loss,Parameter,Waktu,Catatan
+Transformer,"AG News (8,000 train)",0.8290,0.1723,"4,172,292",149s,"2 layers, 4 heads, warmup scheduler"
+LSTM,"AG News (8,000 train)",0.8330,0.1293,"4,567,300",121s,"Bidirectional, 2 layers, dropout 0.3"
+CNN 1D,"AG News (8,000 train)",0.8565,0.3928,"4,056,964",38s,"Kernel [2,3,4], BatchNorm, max pooling"
+MLP,"AG News (8,000 train)",0.8310,0.1094,"3,973,764",18s,"2 hidden layers, LayerNorm, mean pooling"

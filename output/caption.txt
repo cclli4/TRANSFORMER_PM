@@ -1,0 +1,2 @@
+Greedy: a dog running in the grass with its tongue out
+Beam: a dog running across a lush green field

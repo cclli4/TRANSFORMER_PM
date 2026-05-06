@@ -1,0 +1,3 @@
+Method,Caption,Word Count,Inference Time (s)
+Greedy,a dog running in the grass with its tongue out,10,2.4032
+Beam Search,a dog running across a lush green field,8,4.267

@@ -1,0 +1,4 @@
+Model,Dataset,Accuracy,Loss,Parameter,Waktu,Catatan
+ViT (patch=4),"CIFAR-10 (10,000 train)",0.3590,1.7146,"546,186",493s,"patch 4×4, 64 patches, CLS token, Pre-LN"
+ViT (patch=8),"CIFAR-10 (10,000 train)",0.3350,1.8507,"558,474",141s,"patch 8×8, 16 patches, CLS token, Pre-LN"
+CNN,"CIFAR-10 (10,000 train)",0.4310,1.6720,"175,658",141s,"3 conv blocks, BatchNorm, AdaptiveAvgPool"
